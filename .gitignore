@@ -1,0 +1,23 @@
+# Visual Studio temporary files
+.vs/
+*.suo
+*.user
+*.pdb
+*.obj
+*.o
+
+# Binaries and intermediate files
+[Bb]in/
+[Oo]bj/
+*.exe
+*.dll
+*.mdb
+*.lock.json
+*.cache
+
+# NuGet packages
+/packages
+/PackageRestore
+
+# Log files
+*.log
